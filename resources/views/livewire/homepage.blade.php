@@ -9,7 +9,6 @@
         <div aria-hidden="true" class="cyber-grid animate-grid-drift pointer-events-none absolute inset-0 -z-10 opacity-40 mask-[radial-gradient(70%_70%_at_50%_35%,white,transparent)]"></div>
 
         <div class="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-12 lg:px-8 lg:py-16">
-            {{-- Fixed width from 1024px: app.css sizes the portrait from where this column ends. --}}
             <div class="hero-identity__text relative z-10 lg:w-md xl:w-120">
                 <h1 class="font-heading tracking-tight text-5xl sm:text-6xl xl:text-7xl">
                     <span class="blinking-cursor block min-h-[1.2em] text-glow text-gray-900 dark:text-white" data-typewriter="Web developer." data-typewriter>Web developer.</span>
@@ -33,11 +32,10 @@
     {{-- Hidden over the hero; fades in as the hero slides up under it (add reveal_lead="80" etc. to show it earlier). --}}
     <x-section-anchor-nav reveal_lead="30" reveal_after="top" :sections="['about' => 'About', 'experience' => 'Relevant Experiences', 'blog' => 'Blog', 'specs' => 'WFH Specs']" />
 
-    {{-- About, with a facts panel --}}
     <section class="bg-gray-200 dark:bg-gray-800">
         <div class="isolate">
             <!-- Short summary for About Me section -->
-            <div class="mx-auto max-w-7xl pb-16 pt-32 px-6 sm:mt-40 lg:px-8">
+            <div class="mx-auto max-w-7xl pb-16 pt-32 px-6 lg:px-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
                     <x-header-section-pill id="about" class="scroll-mt-(--anchor-offset) transition duration-2000 -translate-x-32 opacity-0 intersect-once intersect-half intersect:translate-x-0 intersect:opacity-100">About</x-header-section-pill>
                     <p class="mt-6 max-w-2xl text-lg/8 text-gray-800 dark:text-gray-100 transition duration-2000 -translate-x-32 opacity-0 intersect-once intersect-half intersect:translate-x-0 intersect:opacity-100 delay-500">My name is Jeanne Kevin T. Decena and you may call me Kevin for short. Welcome to my personal website! I'm an IT graduate with more than six years of experience developing and maintaining web systems. I'm passionate about creating solutions that scale with your business and easy maintenance. Every project starts with intricate planning aimed at measurable results: turning visitors into paying customers through robust features and a user-friendly experience. The systems I build are designed so your team can manage them with minimal overhead.</p>
@@ -52,7 +50,8 @@
 
             <x-blocky-background />
 
-            <div class="mx-auto max-w-7xl pb-16 pt-32 px-6 sm:mt-40 lg:px-8">
+            <!-- Summary of the latest 3 work experiences -->
+            <div class="mx-auto max-w-7xl pb-16 pt-32 px-6 lg:px-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
                     <x-header-section-pill id="experience" class="scroll-mt-(--anchor-offset) transition duration-2000 -translate-x-32 opacity-0 intersect-once intersect-half intersect:translate-x-0 intersect:opacity-100">Relevant Experiences</x-header-section-pill>
 
@@ -114,7 +113,7 @@
             <x-blocky-background />
 
             <!-- Latest posts from blog section -->
-            <div class="mx-auto max-w-7xl pb-16 pt-32 px-6 sm:mt-40 lg:px-8">
+            <div class="mx-auto max-w-7xl pb-16 pt-32 px-6 lg:px-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
                     <x-header-section-pill id="blog" class="scroll-mt-(--anchor-offset) transition duration-2000 -translate-x-32 opacity-0 intersect-once intersect-half intersect:translate-x-0 intersect:opacity-100">From the Blog...</x-header-section-pill>
                     <p class="mt-6 max-w-2xl text-lg/8 text-gray-800 dark:text-gray-100 transition duration-2000 -translate-x-32 opacity-0 intersect-once intersect-half intersect:translate-x-0 intersect:opacity-100 delay-500">Latest updates from me!</p>
