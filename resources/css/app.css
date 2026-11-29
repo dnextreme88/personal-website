@@ -50,14 +50,6 @@
     }
 }
 
-@font-face {
-    font-family: 'Neon Retro';
-    src:
-        url('../fonts/Neonblitz.ttf') format('truetype'),
-        url('https://fonts.googleapis.com/css?family=Poppins:wght@200;400;700&display=swap') format('woff2');
-    font-display: swap;
-}
-
 /* Define custom CSS here that will be extended by Tailwind */
 /* Examples below */
 @custom-variant dark (&:where(.dark, .dark *));
@@ -135,12 +127,6 @@
     @apply focus:outline-cyan-400;
     @apply transition;
     @apply duration-200;
-}
-
-@utility logo {
-    font-family: 'Neon Retro', sans-serif;
-    @apply text-3xl;
-    @apply tracking-widest;
 }
 
 @utility border-tracer {
