@@ -341,6 +341,7 @@ class SoldItemSeeder extends Seeder
             ['method' => PaymentMethods::REMITTANCE->value, 'remittance_location' => Remittances::GCASH->value],
             ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
             ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
+            ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
         ]);
 
         SellMethod::insert([
@@ -664,6 +665,7 @@ class SoldItemSeeder extends Seeder
             ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
             ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
             ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
+            ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
         ]);
 
         SoldItem::insert([
@@ -6832,6 +6834,26 @@ Dimensions:
                 'tags' => 'female buyer,gaming related,temu haul',
                 'notes' => 'Buyer picked up on 11/20. Received payment on 11/24.',
                 'image_location' => 'sold-items/2026/pokemon2-1.jpg',
+                'created_at' => Carbon::now(),
+                'updated_at' => Carbon::now(),
+            ],
+            [
+                'pay_method_id' => 321,
+                'sell_method_id' => 321,
+                'transaction_id' => '2026_17',
+                'brand' => 'Levi\'s',
+                'name' => null,
+                'type' => 'Polo',
+                'price' => 250,
+                'condition' => 'new',
+                'size' => 'L',
+                'description' => '❗Issue: Minor rust stain (or referred to as oxidation or foxing) on the COO (country of origin) tag
+
+🎯 RFS: Does not fit me anymore as I gained weight. Wardrobe decluttering',
+                'date_sold' => '2026-11-30',
+                'tags' => null,
+                'notes' => 'Buyer picked up on 11/30. Received payment on 12/1.',
+                'image_location' => 'sold-items/2026/levis2-1.jpg',
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ],
