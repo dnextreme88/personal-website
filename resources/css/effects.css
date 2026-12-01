@@ -22,6 +22,35 @@
     }
 }
 
+/* Nav logo — a short neon segment runs around the outer hexagon, and runs
+   faster while the logo link (.group) is hovered. Pair with pathLength="100"
+   on the <polygon> so one loop is exactly -100. */
+@utility logo-hex-trace {
+    stroke-dasharray: 18 82;
+    animation: logo-hex-trace 3s linear infinite;
+
+    .group:hover & {
+        animation-duration: 1.2s;
+    }
+}
+
+@keyframes logo-hex-trace {
+    to {
+        stroke-dashoffset: -100;
+    }
+}
+
+/* Nav logo — slow breathing pulse on the inner hexagon. */
+@utility logo-hex-inner {
+    animation: logo-hex-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes logo-hex-pulse {
+    50% {
+        opacity: 0.3;
+    }
+}
+
 /* Pairs with the static .bg-gradient-blue background in app.css. */
 @utility animate-shimmering-gradient {
     animation: shimmering-gradient 8s linear infinite;
@@ -521,6 +550,7 @@
     .animate-shimmering-gradient,
     .animate-cyber-scan,
     .marching-border,
+    .logo-hex-inner,
     .skeleton-loader,
     .skeleton-loader-lg,
     .card-square-reflection::after,
@@ -537,6 +567,12 @@
     .route-station.is-current .route-node::after,
     .blinking-cursor::after {
         display: none !important;
+    }
+
+    /* Without the dash the nav logo trace draws the full hexagon. */
+    .logo-hex-trace {
+        animation: none !important;
+        stroke-dasharray: none;
     }
 
     /* hero-flicker starts hidden and reveals via animation — keep it visible. */

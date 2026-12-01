@@ -46,6 +46,8 @@ how it was verified.
 - [20261129-package-updates.md](20261129-package-updates.md) — npm and Composer package updates
   (tailwindcss-intersect 3, Filament 5.12, Laravel 13.44, Livewire 4.4) and the move of custom CSS
   classes from `@layer utilities` to Tailwind v4 `@utility` / `@layer components` (executed **2026-11-29**).
+- [20261129-kd-hex-logo.md](20261129-kd-hex-logo.md) — KD circuit-hex logo: animated inline SVG in the nav,
+  standalone SVG, SVG favicon with .ico fallback, and PNG/WebP/AVIF exports (executed **2026-11-29**).
 
 ## Conventions
 

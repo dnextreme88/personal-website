@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 26 88 88" width="88" height="88">
+    <style>
+        .hex { stroke: #00f0ff; }
+        .kd { stroke: #ff00e5; }
+        @media (prefers-color-scheme: light) {
+            .hex { stroke: #0e7490; }
+            .kd { stroke: #c026d3; }
+        }
+    </style>
+    <g fill="none" stroke-linejoin="round">
+        <polygon class="hex" points="100,30 134.6,50 134.6,90 100,110 65.4,90 65.4,50" stroke-width="6" />
+        <g class="kd" stroke-width="6">
+            <path d="M76.5 60.5V79.5M78.5 70L95.5 58.5" stroke-linecap="square" />
+            <path d="M84.5 65.9L95.5 81.5" />
+            <path d="M104.5 60.5H115.5Q124.5 60.5 124.5 69.5V70.5Q124.5 79.5 115.5 79.5H104.5Z" />
+        </g>
+    </g>
+</svg>

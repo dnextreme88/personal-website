@@ -10,7 +10,9 @@
         <title>{{ config('app.name', 'Kevin\'s Portfolio') }}</title>
 
         <!-- Favicon -->
-        <link rel="shortcut icon" href="{{ asset('images/logo.ico') }}" />
+        <link rel="icon" href="{{ asset('images/logo-icon.svg') }}" type="image/svg+xml" />
+        <link rel="icon" href="{{ asset('images/logo.ico') }}" sizes="any" />
+        <link rel="apple-touch-icon" href="{{ asset('images/logo-180.png') }}" />
 
         {{-- Fonts --}}
         <link rel="preconnect" href="https://fonts.bunny.net" />
