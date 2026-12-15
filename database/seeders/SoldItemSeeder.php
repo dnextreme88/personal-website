@@ -1971,7 +1971,7 @@ Details:
                 'transaction_id' => '2018_15',
                 'brand' => 'Ralph Lauren',
                 'name' => null,
-                'type' => 'Sweater',
+                'type' => 'Sweatshirt',
                 'price' => 200,
                 'condition' => 'new',
                 'size' => 'XL',
