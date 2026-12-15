@@ -342,6 +342,9 @@ class SoldItemSeeder extends Seeder
             ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
             ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
             ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
+            ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
+            ['method' => PaymentMethods::DROPPING_AREA_CASHOUT, 'remittance_location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
+            ['method' => PaymentMethods::CASH_ON_HAND->value, 'remittance_location' => 'Baguio Palace Hotel (Legarda branch)'],
         ]);
 
         SellMethod::insert([
@@ -666,6 +669,9 @@ class SoldItemSeeder extends Seeder
             ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
             ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_203->value],
             ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
+            ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
+            ['method' => SellMethods::DROPPING->value, 'location' => DroppingAreas::MABINI_SHOPPING_CENTER_ROOM_204->value],
+            ['method' => SellMethods::MEETUP->value, 'location' => 'Baguio Palace Hotel (Legarda branch)'],
         ]);
 
         SoldItem::insert([
@@ -6854,6 +6860,68 @@ Dimensions:
                 'tags' => null,
                 'notes' => 'Buyer picked up on 11/30. Received payment on 12/1.',
                 'image_location' => 'sold-items/2026/levis2-1.jpg',
+                'created_at' => Carbon::now(),
+                'updated_at' => Carbon::now(),
+            ],
+            [
+                'pay_method_id' => 322,
+                'sell_method_id' => 322,
+                'transaction_id' => '2026_18',
+                'brand' => 'Colorado',
+                'name' => null,
+                'type' => 'Polo',
+                'price' => 150,
+                'condition' => 'new',
+                'size' => 'XL',
+                'description' => 'null',
+                'date_sold' => '2026-12-07',
+                'tags' => 'australia',
+                'notes' => 'Buyer picked up on 12/7. Received payment on 12/8.',
+                'image_location' => 'sold-items/2026/colorado2-1.jpg',
+                'created_at' => Carbon::now(),
+                'updated_at' => Carbon::now(),
+            ],
+            [
+                'pay_method_id' => 323,
+                'sell_method_id' => 323,
+                'transaction_id' => '2026_18',
+                'brand' => 'Minions',
+                'name' => null,
+                'type' => 'Toy',
+                'price' => 50,
+                'condition' => 'new',
+                'size' => 'N/A',
+                'description' => 'Details:
+* ⚡Battery operated though I am not sure what type of battery would fit in the slot
+* ⚡Moveable hands',
+                'date_sold' => '2026-12-07',
+                'tags' => 'received as gift',
+                'notes' => 'Buyer picked up on 12/7. Received payment on 12/8.',
+                'image_location' => 'sold-items/2026/minions2-1.jpg',
+                'created_at' => Carbon::now(),
+                'updated_at' => Carbon::now(),
+            ],
+            [
+                'pay_method_id' => 324,
+                'sell_method_id' => 324,
+                'transaction_id' => '2026_19',
+                'brand' => 'Lee',
+                'name' => null,
+                'type' => 'Sweatshirt',
+                'price' => 300,
+                'condition' => 'new',
+                'size' => 'M or L',
+                'description' => '⭐ Last Price: P250
+
+Details:
+* ⚡Front graphic contains the Busch Stadium text while the Cardinals graphic show up on the rear part of the sweatshirt
+* ⚡This is a 3/4 sweatshirt
+
+🎯 RFS: Does not fit me anymore as I gained weight. Wardrobe decluttering',
+                'date_sold' => '2026-12-14',
+                'tags' => 'australia',
+                'notes' => null,
+                'image_location' => 'sold-items/2026/lee3-1.jpg',
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ],
