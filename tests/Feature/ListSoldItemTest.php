@@ -5,11 +5,18 @@ use App\Models\PayMethod;
 use App\Models\SellMethod;
 use App\Models\SoldItem;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
 use Livewire\Livewire;
 
 uses(RefreshDatabase::class);
 
 beforeEach(function () {
+    // The page uses the MySQL functions YEAR() and MONTH(), which SQLite does not have
+    if (DB::getDriverName() === 'sqlite') {
+        DB::connection()->getPdo()->sqliteCreateFunction('YEAR', fn (string $date) => (int) date('Y', strtotime($date)), 1);
+        DB::connection()->getPdo()->sqliteCreateFunction('MONTH', fn (string $date) => (int) date('n', strtotime($date)), 1);
+    }
+
     PayMethod::create(['method' => 'cash on-hand', 'remittance_location' => 'SM']);
     SellMethod::create(['method' => 'meetup', 'location' => 'SM']);
 });

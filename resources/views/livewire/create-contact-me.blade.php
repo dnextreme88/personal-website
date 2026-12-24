@@ -19,6 +19,8 @@
                     <p class="mt-6 text-gray-600 dark:text-gray-400">All fields marked with <x-red-asterisk /> are required.</p>
 
                     <form wire:submit.prevent="create_contact_me" class="mt-12">
+                        <x-honeypot livewire-model="extra_fields" />
+
                         <div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
                             <div>
                                 <x-forms.input-label is_required="true" value="First name" for="first_name" />

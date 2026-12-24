@@ -15,7 +15,9 @@
         "laravel/framework": "^13.44.1",
         "laravel/tinker": "^3.2.0",
         "livewire/livewire": "^4.4.10",
-        "masmerise/livewire-toaster": "^2.10"
+        "masmerise/livewire-toaster": "^2.10",
+        "resend/resend-laravel": "^1.7",
+        "spatie/laravel-honeypot": "^4.7.3"
     },
     "require-dev": {
         "fakerphp/faker": "^1.24.1",

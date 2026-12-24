@@ -48,6 +48,9 @@ how it was verified.
   classes from `@layer utilities` to Tailwind v4 `@utility` / `@layer components` (executed **2026-11-29**).
 - [20261129-kd-hex-logo.md](20261129-kd-hex-logo.md) — KD circuit-hex logo: animated inline SVG in the nav,
   standalone SVG, SVG favicon with .ico fallback, and PNG/WebP/AVIF exports (executed **2026-11-29**).
+- [20261224-contact-form-honeypot.md](20261224-contact-form-honeypot.md) — Spam protection for the contact form with
+  `spatie/laravel-honeypot`: hidden honeypot field, minimum submit time, and tests. Also installs
+  `resend/resend-laravel` for later use (executed **2026-12-24**).
 
 ## Conventions
 
