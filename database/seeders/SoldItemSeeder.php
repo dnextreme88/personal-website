@@ -6873,7 +6873,7 @@ Dimensions:
                 'price' => 150,
                 'condition' => 'new',
                 'size' => 'XL',
-                'description' => 'null',
+                'description' => null,
                 'date_sold' => '2026-12-07',
                 'tags' => 'australia',
                 'notes' => 'Buyer picked up on 12/7. Received payment on 12/8.',
