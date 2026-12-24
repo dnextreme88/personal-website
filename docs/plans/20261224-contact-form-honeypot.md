@@ -1,10 +1,12 @@
-# Add spam protection to the contact form with spatie/laravel-honeypot
+# Add spam protection to the contact form with spatie/laravel-honeypot, and install Resend
 
 > **Executed 2026-12-24** on `feature/20261224-contact-form-honeypot`.
 >
 > - **Changed**: `composer.json`, `composer.lock`, `config/honeypot.php` (published, default values),
 >   `app/Livewire/CreateContactMe.php`, `resources/views/livewire/create-contact-me.blade.php`, and
 >   `tests/Feature/CreateContactMeTest.php` (new, 4 tests).
+> - **Added after the original plan**: `resend/resend-laravel` 1.7, installed but not in use. See
+>   [Resend](#resend-installed-not-in-use) below.
 > - **Skipped**: honeypot on the Filament admin login, spam log, rate limit, CAPTCHA.
 > - **Verification**: the 4 new tests pass. In the browser, two consecutive messages were sent and a filled honeypot
 >   got a 403. The full suite ran on SQLite, so 12 `ListSoldItemTest` tests could not pass: the sold items page uses
@@ -64,6 +66,24 @@ hidden fields: a field that must stay empty, and an encrypted timestamp that rej
 
 5. **Plan record**: copy this plan to `docs/plans/20261224-contact-form-honeypot.md` with an outcome banner. Add the
    entry to `docs/plans/README.md`.
+
+## Resend (installed, not in use)
+
+Resend will send the emails once the website is hosted live. There is no API key yet, so this step only prepares it.
+
+- `composer require resend/resend-laravel`.
+- `.env.example` has `RESEND_API_KEY=re_123456789`, the example value from the package docs.
+- `CreateContactMe.php` has the example from the package docs, commented out with a TODO. The contact form still sends
+  its email through `Mail::to()` and the mailer set in `MAIL_MAILER`.
+
+To do before it goes live:
+
+- Set a real `RESEND_API_KEY`, then either set `MAIL_MAILER=resend` or use the commented code. `config/mail.php` already
+  has the `resend` mailer, so `MAIL_MAILER=resend` needs no code change.
+- Resend sends only from a verified domain. `SendEmailToMe` uses the address of the visitor as the sender, so it must
+  change to an address on that domain, with the visitor as the reply-to address.
+- The package adds a public `POST /resend/webhook` route. Set `RESEND_WEBHOOK_SECRET` to verify its requests, or
+  `RESEND_ROUTES=false` to remove it.
 
 ## Behavior to know
 

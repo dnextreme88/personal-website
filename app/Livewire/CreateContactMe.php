@@ -7,6 +7,7 @@ use App\Models\ContactMe;
 use Illuminate\Support\Facades\Mail;
 use Livewire\Component;
 use Masmerise\Toaster\Toaster;
+// use Resend\Laravel\Facades\Resend;
 use Spatie\Honeypot\Http\Livewire\Concerns\HoneypotData;
 use Spatie\Honeypot\Http\Livewire\Concerns\UsesSpamProtection;
 
@@ -54,6 +55,16 @@ class CreateContactMe extends Component
         ]);
 
         Mail::to(env('MAIL_TO_PERSONAL_ADDRESS', 'cross.defect@gmail.com'))->send(new SendEmailToMe($contact_me));
+
+        // TODO: to be implemented, left here for future reference
+        /*
+        Resend::emails()->send([
+            'from' => 'onboarding@resend.dev',
+            'to' => 'user@gmail.com',
+            'subject' => 'hello world',
+            'text' => 'it works!',
+        ]);
+        */
 
         // A full reset unsets the typed honeypot property and breaks the next message
         $this->resetExcept('extra_fields');
