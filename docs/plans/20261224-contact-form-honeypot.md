@@ -9,8 +9,9 @@
 >   [Resend](#resend-installed-not-in-use) below.
 > - **Skipped**: honeypot on the Filament admin login, spam log, rate limit, CAPTCHA.
 > - **Verification**: the 4 new tests pass. In the browser, two consecutive messages were sent and a filled honeypot
->   got a 403. The full suite ran on SQLite, so 12 `ListSoldItemTest` tests could not pass: the sold items page uses
->   the MySQL function `YEAR()`. They were not run against MySQL.
+>   got a 403. The full suite passes on MySQL (128 tests), in a separate temporary database.
+> - **Test fix**: 12 `ListSoldItemTest` tests failed on SQLite, because the sold items page uses the MySQL functions
+>   `YEAR()` and `MONTH()`. The test file now defines them for SQLite. The page code did not change.
 
 ## Context
 
